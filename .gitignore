@@ -43,3 +43,10 @@ htmlcov/
 
 # Node / pnpm (just in case you add frontend later)
 node_modules/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
